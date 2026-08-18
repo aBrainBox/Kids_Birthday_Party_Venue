@@ -119,3 +119,8 @@ html.dark-mode .dropdown-item:active {
   background-color: var(--primary);
   color: #fff;
 }
+
+/* Fix calendar icon in date inputs for dark mode */
+html.dark-mode input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}

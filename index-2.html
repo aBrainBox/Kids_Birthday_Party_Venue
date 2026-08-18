@@ -42,7 +42,7 @@
         </a>
         <ul class="dropdown-menu w-100 border-0 shadow-sm position-static">
           <li><a class="dropdown-item py-2" href="index.html">Home 1</a></li>
-          <li><a class="dropdown-item py-2" href="index-2.html">Home 2</a></li>
+          <li><a class="dropdown-item py-2 active" href="index-2.html">Home 2</a></li>
         </ul>
       </div>
       <a href="pages/about.html" class="mobile-nav-link">About</a>
@@ -84,7 +84,7 @@
           </a>
           <ul class="dropdown-menu border-0 shadow-sm rounded-3 mt-2">
             <li><a class="dropdown-item py-2" href="index.html">Home 1</a></li>
-            <li><a class="dropdown-item py-2" href="index-2.html">Home 2</a></li>
+            <li><a class="dropdown-item py-2 active" href="index-2.html">Home 2</a></li>
           </ul>
         </div>
         <a href="pages/about.html" class="nav-link">About</a>
@@ -113,9 +113,9 @@
 
   <main>
     <!-- Section 1: Split Hero -->
-    <section class="vh-100 min-vh-100 position-relative">
-      <div class="row g-0 h-100 mobile-stack-row">
-        <div class="col-lg-6 d-flex align-items-center bg-subtle px-4 px-md-5">
+    <section class="min-vh-100 position-relative d-flex flex-column">
+      <div class="row g-0 flex-grow-1 mobile-stack-row">
+        <div class="col-lg-6 d-flex align-items-center bg-subtle p-5">
           <div class="w-100" style="max-width: 600px; margin: 0 auto;">
             <div class="animate-fade-right">
               <span class="section-eyebrow mb-3">Premium Experience</span>
@@ -133,10 +133,10 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-6 position-relative h-100 d-none d-lg-block">
-          <div class="position-absolute top-0 start-0 w-100 h-100 overflow-hidden animate-scale">
+        <div class="col-lg-6 d-flex flex-column" style="min-height: 40vh;">
+          <div class="flex-grow-1 position-relative overflow-hidden animate-scale">
             <img src="https://images.pexels.com/photos/16220866/pexels-photo-16220866.jpeg"
-              alt="Kids playing with confetti" class="w-100 h-100 object-fit-cover" style="object-position: center;">
+              alt="Kids playing with confetti" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover" style="object-position: center;">
           </div>
         </div>
       </div>
@@ -159,36 +159,28 @@
 
           <div class="animate-fade-up position-relative z-1" style="transition-delay: 0.1s;">
             <div class="text-center bg-surface p-4 rounded-4 shadow-sm h-100 border border-primary-subtle hover-lift">
-              <div
-                class="d-inline-flex justify-content-center align-items-center bg-primary text-white rounded-circle mb-4 fw-bold fs-4"
-                style="width: 60px; height: 60px;">1</div>
+              <img src="assets/img/step_1_date.jpg" alt="Choose Date" class="mb-4 mx-auto rounded-circle shadow-sm" style="width: 80px; height: 80px; object-fit: cover;">
               <h3 class="h5 mb-3">Choose Date</h3>
               <p class="text-muted mb-0">Select your preferred weekend or weekday slot from our live calendar.</p>
             </div>
           </div>
           <div class="animate-fade-up position-relative z-1" style="transition-delay: 0.2s;">
             <div class="text-center bg-surface p-4 rounded-4 shadow-sm h-100 border border-primary-subtle hover-lift">
-              <div
-                class="d-inline-flex justify-content-center align-items-center bg-primary text-white rounded-circle mb-4 fw-bold fs-4"
-                style="width: 60px; height: 60px;">2</div>
+              <img src="assets/img/step_2_package.jpg" alt="Select Package" class="mb-4 mx-auto rounded-circle shadow-sm" style="width: 80px; height: 80px; object-fit: cover;">
               <h3 class="h5 mb-3">Select Package</h3>
               <p class="text-muted mb-0">Find the perfect age-appropriate package that fits your guest list.</p>
             </div>
           </div>
           <div class="animate-fade-up position-relative z-1" style="transition-delay: 0.3s;">
             <div class="text-center bg-surface p-4 rounded-4 shadow-sm h-100 border border-primary-subtle hover-lift">
-              <div
-                class="d-inline-flex justify-content-center align-items-center bg-primary text-white rounded-circle mb-4 fw-bold fs-4"
-                style="width: 60px; height: 60px;">3</div>
+              <img src="assets/img/step_3_theme.jpg" alt="Pick Theme" class="mb-4 mx-auto rounded-circle shadow-sm" style="width: 80px; height: 80px; object-fit: cover;">
               <h3 class="h5 mb-3">Pick Theme</h3>
               <p class="text-muted mb-0">Customize the experience with their favorite characters and colors.</p>
             </div>
           </div>
           <div class="animate-fade-up position-relative z-1" style="transition-delay: 0.4s;">
             <div class="text-center bg-surface p-4 rounded-4 shadow-sm h-100 border border-primary-subtle hover-lift">
-              <div
-                class="d-inline-flex justify-content-center align-items-center bg-primary text-white rounded-circle mb-4 fw-bold fs-4"
-                style="width: 60px; height: 60px;">4</div>
+              <img src="assets/img/step_4_enjoy.jpg" alt="Enjoy!" class="mb-4 mx-auto rounded-circle shadow-sm" style="width: 80px; height: 80px; object-fit: cover;">
               <h3 class="h5 mb-3">Enjoy!</h3>
               <p class="text-muted mb-0">Show up and let our dedicated crew handle the rest.</p>
             </div>
@@ -268,7 +260,7 @@
               <img src="https://images.pexels.com/photos/7180617/pexels-photo-7180617.jpeg"
                 class="card-img-top object-fit-cover" style="height: 220px;" alt="Private Venue Access">
               <div class="card-body p-4">
-                <i class="bi bi-house-heart fs-1 text-primary mb-3"></i>
+                <i class="bi bi-house-heart fs-1 mb-3" style="color: #0d6efd;"></i>
                 <h4 class="h5 mb-2">Private Venue Access</h4>
                 <p class="text-muted mb-0">The entire space is dedicated solely to your party for the duration.</p>
               </div>
@@ -279,7 +271,7 @@
               <img src="https://images.pexels.com/photos/6148528/pexels-photo-6148528.jpeg"
                 class="card-img-top object-fit-cover" style="height: 220px;" alt="Digital Invitations">
               <div class="card-body p-4">
-                <i class="bi bi-envelope-paper fs-1 text-secondary mb-3"></i>
+                <i class="bi bi-envelope-paper fs-1 mb-3" style="color: #0d6efd;"></i>
                 <h4 class="h5 mb-2">Digital Invitations</h4>
                 <p class="text-muted mb-0">Custom-designed themed digital invites with RSVP tracking.</p>
               </div>
@@ -290,7 +282,7 @@
               <img src="https://images.pexels.com/photos/7155988/pexels-photo-7155988.jpeg"
                 class="card-img-top object-fit-cover" style="height: 220px;" alt="Kids Meals & Drinks">
               <div class="card-body p-4">
-                <i class="bi bi-cup-straw fs-1 text-accent mb-3"></i>
+                <i class="bi bi-cup-straw fs-1 mb-3" style="color: #0d6efd;"></i>
                 <h4 class="h5 mb-2">Kids Meals & Drinks</h4>
                 <p class="text-muted mb-0">Delicious, kid-friendly catering and unlimited juice and water.</p>
               </div>
@@ -301,7 +293,7 @@
               <img src="https://images.pexels.com/photos/38686252/pexels-photo-38686252.jpeg"
                 class="card-img-top object-fit-cover" style="height: 220px;" alt="Photo Backdrop">
               <div class="card-body p-4">
-                <i class="bi bi-camera fs-1 text-primary mb-3"></i>
+                <i class="bi bi-camera fs-1 mb-3" style="color: #0d6efd;"></i>
                 <h4 class="h5 mb-2">Photo Backdrop</h4>
                 <p class="text-muted mb-0">A stunning themed photo area to capture the memories.</p>
               </div>
@@ -312,7 +304,7 @@
               <img src="https://images.pexels.com/photos/3171837/pexels-photo-3171837.jpeg"
                 class="card-img-top object-fit-cover" style="height: 220px;" alt="Setup & Cleanup">
               <div class="card-body p-4">
-                <i class="bi bi-stars fs-1 text-secondary mb-3"></i>
+                <i class="bi bi-stars fs-1 mb-3" style="color: #0d6efd;"></i>
                 <h4 class="h5 mb-2">Setup & Cleanup</h4>
                 <p class="text-muted mb-0">You literally don't have to lift a finger. We handle the mess.</p>
               </div>
@@ -338,7 +330,7 @@
 
         <div class="auto-grid-2 justify-content-center">
           <div class="animate-fade-right">
-            <div class="card p-5 border-0 shadow-sm rounded-4 h-100 hover-lift bg-surface">
+            <div class="card p-5 border-0 shadow-sm rounded-4 h-100 hover-lift bg-surface text-center">
               <div class="text-warning fs-4 mb-3">
                 <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                   class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
@@ -346,7 +338,7 @@
               <p class="fs-5 text-muted fst-italic mb-4 flex-grow-1">"The most stress-free birthday I've ever hosted.
                 The team was incredible, the Pirate theme was phenomenal, and my son hasn't stopped talking about it!"
               </p>
-              <div class="d-flex align-items-center gap-3">
+              <div class="d-flex align-items-center justify-content-center gap-3 text-start">
                 <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200"
                   alt="Sarah J." class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
                 <div>
@@ -358,14 +350,14 @@
           </div>
 
           <div class="animate-fade-left">
-            <div class="card p-5 border-0 shadow-sm rounded-4 h-100 hover-lift bg-surface">
+            <div class="card p-5 border-0 shadow-sm rounded-4 h-100 hover-lift bg-surface text-center">
               <div class="text-warning fs-4 mb-3">
                 <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                   class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
               </div>
               <p class="fs-5 text-muted fst-italic mb-4 flex-grow-1">"We booked the Fairy theme for my daughter. The
                 attention to detail in the decorations was breathtaking. We will absolutely be returning next year."</p>
-              <div class="d-flex align-items-center gap-3">
+              <div class="d-flex align-items-center justify-content-center gap-3 text-start">
                 <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&q=80&w=200"
                   alt="Michael T." class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
                 <div>
