@@ -1,0 +1,34 @@
+/* RTL Mode Overrides */
+html[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir="rtl"] .nav-link::after {
+  right: 0;
+  left: auto;
+}
+
+/* Header & Sidebar Drawer adjustments */
+html[dir="rtl"] .mobile-sidebar {
+  right: auto;
+  left: -100%;
+}
+
+html[dir="rtl"] .mobile-sidebar.open {
+  left: 0;
+}
+
+/* Any specific margin/padding flips (using logical properties where possible is better, but here we cover specifics) */
+html[dir="rtl"] .animate-fade-left {
+  /* In RTL, fade 'left' means coming from right */
+  transform: translateX(-40px);
+}
+
+html[dir="rtl"] .animate-fade-left.is-visible {
+  transform: translateX(0);
+}
+
+html[dir="rtl"] .footer-link:hover {
+  transform: translateX(-4px); /* move left on hover instead of right */
+}

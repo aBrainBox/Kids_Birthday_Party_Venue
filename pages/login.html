@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parent Login | PartyVenue</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  
+  <style>
+    /* Full height centering for auth pages */
+    .auth-wrapper {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5rem 1rem 2rem;
+      background-color: var(--bg-subtle);
+    }
+    .auth-card {
+      width: 100%;
+      max-width: 450px;
+      background: var(--bg-surface);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      padding: 2.5rem;
+      border: 1px solid var(--border-color);
+    }
+    .social-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      color: var(--text-main);
+      font-weight: 500;
+      transition: all var(--transition-fast);
+      text-decoration: none;
+    }
+    .social-btn:hover {
+      background: var(--bg-subtle);
+      border-color: var(--text-muted);
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23ff4d6d' class='bi bi-stars' viewBox='0 0 16 16'%3E%3Cpath d='M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.73 1.73 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.73 1.73 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.73 1.73 0 0 0 3.407 2.31zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Theme toggle fixed to top right for accessibility -->
+  <div class="position-absolute top-0 end-0 p-3 m-2 d-flex gap-2 z-3">
+    <button class="icon-btn theme-toggle shadow-sm bg-surface" aria-label="Toggle Dark Mode">
+      <i class="bi bi-moon-stars"></i>
+    </button>
+    <button class="icon-btn rtl-toggle shadow-sm bg-surface" aria-label="Toggle RTL">
+      <i class="bi bi-arrow-left-right"></i>
+    </button>
+  </div>
+
+  <div class="auth-wrapper">
+    <div class="auth-card animate-fade-up">
+      <div class="text-center mb-4">
+        <a href="../index.html" class="brand justify-content-center mb-3">
+          <i class="bi bi-stars"></i>
+          <span>PartyVenue</span>
+        </a>
+        <h1 class="h3 fw-bold" style="font-family: var(--font-heading);">Welcome Back</h1>
+        <p class="text-muted">Log in to manage your bookings.</p>
+      </div>
+      
+      <form action="dashboard.html">
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" placeholder="parent@example.com" required>
+        </div>
+        
+        <div class="form-group mb-3">
+          <label class="form-label">Password</label>
+          <div class="input-group">
+            <input type="password" class="form-control border-end-0" placeholder="••••••••" id="loginPassword" required>
+            <span class="input-group-text bg-transparent cursor-pointer border-start-0" onclick="togglePasswordVisibility('loginPassword', this)">
+              <i class="bi bi-eye"></i>
+            </span>
+          </div>
+        </div>
+        
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div class="form-check mb-0">
+            <input class="form-check-input" type="checkbox" id="rememberMe">
+            <label class="form-check-label text-muted small" for="rememberMe">
+              Remember me
+            </label>
+          </div>
+          <a href="#" class="small text-primary text-decoration-none">Forgot password?</a>
+        </div>
+        
+        <button type="submit" class="btn btn-primary w-100 mb-4">Sign In</button>
+        
+        <div class="position-relative text-center mb-4">
+          <hr class="text-muted">
+          <span class="position-absolute top-50 start-50 translate-middle bg-surface px-3 text-muted small">Or continue with</span>
+        </div>
+        
+        <div class="d-flex justify-content-center gap-4 mb-4">
+          <a href="dashboard.html" class="social-icon-only-btn" aria-label="Continue with Google">
+            <i class="bi bi-google text-danger"></i>
+          </a>
+          <a href="dashboard.html" class="social-icon-only-btn" aria-label="Continue with Facebook">
+            <i class="bi bi-facebook text-primary"></i>
+          </a>
+          <a href="dashboard.html" class="social-icon-only-btn" aria-label="Continue with Apple">
+            <i class="bi bi-apple"></i>
+          </a>
+        </div>
+        
+        <p class="text-center mb-0 text-muted">
+          Don't have an account? <a href="signup.html" class="text-primary fw-medium text-decoration-none">Sign up</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

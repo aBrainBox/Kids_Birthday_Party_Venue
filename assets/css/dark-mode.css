@@ -1,0 +1,121 @@
+/* Dark Mode Variables and Overrides */
+html.dark-mode {
+  --bg-color: #0F172A;
+  --bg-surface: #1E293B;
+  --bg-subtle: #334155;
+  
+  --text-main: #F8FAFC;
+  --text-muted: #94A3B8;
+  
+  --border-color: #334155;
+  
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5);
+  --shadow-hover: 0 20px 25px -5px rgb(0 0 0 / 0.5), 0 8px 10px -6px rgb(0 0 0 / 0.5);
+
+  --bs-body-color: var(--text-main);
+  --bs-body-bg: var(--bg-color);
+}
+
+html.dark-mode body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+}
+
+html.dark-mode .global-header {
+  background: rgba(30, 41, 59, 0.9);
+}
+
+html.dark-mode .mobile-sidebar {
+  background-color: var(--bg-surface);
+}
+
+html.dark-mode .card {
+  background-color: var(--bg-surface);
+  border-color: var(--border-color);
+}
+
+html.dark-mode .btn-outline {
+  color: var(--text-main);
+  border-color: var(--text-muted);
+}
+
+html.dark-mode .form-control,
+html.dark-mode .form-select {
+  background-color: var(--bg-color);
+  border-color: var(--border-color);
+  color: var(--text-main);
+}
+
+html.dark-mode .form-control::placeholder,
+html.dark-mode .form-select::placeholder {
+  color: var(--text-muted);
+  opacity: 0.8;
+}
+
+html.dark-mode .form-control:focus,
+html.dark-mode .form-select:focus {
+  border-color: var(--primary);
+  background-color: var(--bg-color);
+  color: var(--text-main);
+}
+
+html.dark-mode .global-footer {
+  background-color: var(--bg-surface);
+  border-top-color: var(--border-color);
+}
+
+html.dark-mode .bg-white,
+html.dark-mode .bg-light {
+  background-color: var(--bg-surface) !important;
+  color: var(--text-main) !important;
+}
+
+html.dark-mode .table {
+  --bs-table-bg: var(--bg-surface);
+  --bs-table-color: var(--text-main);
+  --bs-table-border-color: var(--border-color);
+  --bs-table-hover-bg: rgba(255, 255, 255, 0.05);
+}
+
+html.dark-mode .table-light {
+  --bs-table-bg: var(--bg-subtle);
+  --bs-table-color: var(--text-main);
+  --bs-table-border-color: var(--border-color);
+}
+
+/* Subtle backgrounds in dark mode should be dark-tinted, not light pastel, with light text */
+html.dark-mode .bg-primary-subtle { background-color: rgba(var(--bs-primary-rgb), 0.15) !important; color: var(--text-main) !important; }
+html.dark-mode .bg-secondary-subtle { background-color: rgba(var(--bs-secondary-rgb), 0.15) !important; color: var(--text-main) !important; }
+html.dark-mode .bg-success-subtle { background-color: rgba(var(--bs-success-rgb), 0.15) !important; color: var(--text-main) !important; }
+html.dark-mode .bg-info-subtle { background-color: rgba(var(--bs-info-rgb), 0.15) !important; color: var(--text-main) !important; }
+html.dark-mode .bg-warning-subtle { background-color: rgba(var(--bs-warning-rgb), 0.15) !important; color: var(--text-main) !important; }
+html.dark-mode .bg-danger-subtle { background-color: rgba(var(--bs-danger-rgb), 0.15) !important; color: var(--text-main) !important; }
+
+/* Fix accordion dropdown arrows visibility in dark mode */
+html.dark-mode .accordion-button::after {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Fix dropdown menus in dark mode */
+html.dark-mode .dropdown-menu {
+  background-color: var(--bg-surface);
+  border-color: var(--border-color) !important;
+}
+
+html.dark-mode .dropdown-item {
+  color: var(--text-main);
+}
+
+html.dark-mode .dropdown-item:hover,
+html.dark-mode .dropdown-item:focus {
+  background-color: var(--bg-subtle);
+  color: var(--text-main);
+}
+
+html.dark-mode .dropdown-item.active,
+html.dark-mode .dropdown-item:active {
+  background-color: var(--primary);
+  color: #fff;
+}
